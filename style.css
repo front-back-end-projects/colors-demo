@@ -1,0 +1,90 @@
+:root {
+    /* light mode */
+    --bg-color-1: hsl(0, 0%, 100%);
+    --bg-color-2: hsl(0, 0%, 95%);
+    --bg-color-3: hsl(0, 0%, 90%);
+    --txt-color-1: hsl(0, 0%, 5%);
+    --txt-color-2: hsl(0, 0%, 30%);
+    --hovering-color-1: hsl(0, 0%, 80%);
+    /* --------------------------- */
+    /* dark mode */
+    --bg-color-4: hsl(0, 0%, 0%);
+    --bg-color-5: hsl(0, 0%, 5%);
+    --bg-color-6: hsl(0, 0%, 10%);
+    --txt-color-3: hsl(0, 0%, 95%);
+    --txt-color-4: hsl(0, 0%, 70%);
+    --hovering-color-2: hsl(0, 0%, 20%);
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+body {
+
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    height: 50vh;
+}
+.container1 {
+    background-color: var(--bg-color-4);
+    width: 100%;
+}
+.container2 {
+    background-color: var(--bg-color-1);
+    width: 100%;
+}
+div {
+    padding: 20px 30px;
+}
+h1 {
+    margin-bottom: 2rem;
+}
+p {
+    margin-bottom: 3rem;
+}
+button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 1rem;
+    font-size: 1.2rem;
+    border-radius: 0.5rem;
+}
+/* bright */
+.container-bright {
+    background-color: var(--bg-color-2);
+    color: var(--txt-color-1);
+    width: 400px;
+    border-radius: 10px;
+}
+.p-bright {
+    color: var(--txt-color-2);
+}
+.button-bright {
+    background-color: var(--bg-color-3);
+}
+.button-bright:hover {
+    background-color: var(--hovering-color-1);
+}
+/* dark */
+.container-dark {
+    background-color: var(--bg-color-5);
+    color : var(--txt-color-3);
+    width: 400px;
+    border-radius: 10px;
+}
+.p-dark {
+    color: var(--txt-color-4);
+}
+.button-dark {
+    background-color: var(--bg-color-6);
+    color: var(--txt-color-3);
+}
+.button-dark:hover {
+    background-color: var(--hovering-color-2);
+}
